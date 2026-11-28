@@ -4,17 +4,17 @@
 
 ## 👉 Live AI Hub
 
-**[Nextera Consulting AI Resources](https://www.nexteraconsult.com/link)**
+**[Nextera Consulting AI Resources](https://www.nexteraconsult.com/ai-hub)**
 
 The AI Hub delivers the same prompts (and more) with interactive customization, better organization, and regular updates.
 
 ### Direct Links
-- **All Prompts** — [nexteraconsult.com/link?path=main](https://nexteraconsult.com/link?path=main)
-- **Advanced Skills** — [nexteraconsult.com/link?cat=adv-skills](https://nexteraconsult.com/link?cat=adv-skills)
-- **n8n Workflows** — [nexteraconsult.com/link?cat=adv-workflows](https://nexteraconsult.com/link?cat=adv-workflows)
+- **All Prompts** — [nexteraconsult.com/ai-hub?path=main](https://nexteraconsult.com/ai-hub?path=main)
+- **Advanced Skills** — [nexteraconsult.com/ai-hub?cat=adv-skills](https://nexteraconsult.com/ai-hub?cat=adv-skills)
+- **n8n Workflows** — [nexteraconsult.com/ai-hub?cat=adv-workflows](https://nexteraconsult.com/ai-hub?cat=adv-workflows)
 
 ## Nextera Consulting Projects
-- [Main Consulting Site](https://www.nexteraconsult.com/link)
+- [Main Consulting Site](https://www.nexteraconsult.com/ai-hub)
 - [Idea Spark](https://www.ideaspark.nexteraconsult.com)
 - [AI Passport](https://www.ai-passport.nexteraconsult.com)
 - [Gatekeeper](https://www.gatekeeper.nexteraconsult.com)
