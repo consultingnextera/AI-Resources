@@ -16,7 +16,7 @@ The AI Hub delivers the same prompts (and more) with interactive customization, 
 ## Nextera Consulting Projects
 - [Main Consulting Site](https://nexteraconsult.com/ai-hub)
 - [Idea Spark](https://ideaspark.nexteraconsult.com)
-- [AI Passport](https://aipassport.nexteraconsult.com)
+- [AI Passport](https://ai-passport.nexteraconsult.com)
 - [Gatekeeper](https://gatekeeper.nexteraconsult.com)
 - [Pulse Tracker](https://pulse-tracker.nexteraconsult.com)
 
