@@ -14,14 +14,14 @@ The AI Hub delivers the same prompts (and more) with interactive customization, 
 - **n8n Workflows** — [nexteraconsult.com/ai-hub?cat=adv-workflows](https://nexteraconsult.com/ai-hub?cat=adv-workflows)
 
 ## Nextera Consulting Projects
-- [Main Consulting Site](https://www.nexteraconsult.com/ai-hub)
-- [Idea Spark](https://www.ideaspark.nexteraconsult.com)
-- [AI Passport](https://www.ai-passport.nexteraconsult.com)
-- [Gatekeeper](https://www.gatekeeper.nexteraconsult.com)
-- [Pulse Tracker](https://www.pulse-tracker.nexteraconsult.com)
+- [Main Consulting Site](https://nexteraconsult.com/ai-hub)
+- [Idea Spark](https://ideaspark.nexteraconsult.com)
+- [AI Passport](https://aipassport.nexteraconsult.com)
+- [Gatekeeper](https://gatekeeper.nexteraconsult.com)
+- [Pulse Tracker](https://pulse-tracker.nexteraconsult.com)
 
 ---
 
-Need custom AI workflows or SEO help for your business? [Book a free consultation →](https://nexteraconsult.com)
+Need custom AI workflows or SEO help for your business? [Book a free consultation →](https://nexteraconsult.com/book)
 
 — Noah Dolinko, Nextera Consulting
